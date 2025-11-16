@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stopwatch — SCT Task 02</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#">SCT • Task 02</a>
+      <nav aria-label="Main">
+        <ul class="tiny-nav">
+          <li><a href="#app">Stopwatch</a></li>
+          <li><a href="#laps">Laps</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app">
+    <div class="container app-grid">
+      <section class="panel timer-panel" aria-labelledby="timerLabel">
+        <h1 id="timerLabel" class="sr-only">Stopwatch</h1>
+
+        <div class="time-display" id="display" aria-live="polite">00:00:00.000</div>
+
+        <div class="controls" role="group" aria-label="Stopwatch controls">
+          <button id="startBtn" class="btn accent" aria-pressed="false">Start</button>
+          <button id="pauseBtn" class="btn" disabled>Pause</button>
+          <button id="lapBtn" class="btn" disabled>Lap</button>
+          <button id="resetBtn" class="btn" disabled>Reset</button>
+        </div>
+
+        <div class="notes">
+          <p><strong>Keyboard:</strong> Space → Start/Pause, L → Lap, R → Reset</p>
+        </div>
+      </section>
+
+      <aside class="panel laps-panel" id="laps" aria-labelledby="lapsLabel">
+        <h2 id="lapsLabel">Lap Times</h2>
+        <div class="lap-actions">
+          <button id="clearLaps" class="btn small">Clear Laps</button>
+          <button id="exportLaps" class="btn small">Export CSV</button>
+        </div>
+
+        <ol id="lapList" class="lap-list" aria-live="polite"></ol>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© SkillCraft Technology — Stopwatch • Task 02</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
