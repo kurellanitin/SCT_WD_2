@@ -21,11 +21,4 @@ A responsive stopwatch web app for SkillCraft Task 02.
 2. Copy files into repo and push.
 3. Open `index.html` in browser or enable GitHub Pages.
 
-## Recommended Git commands
-```bash
-git init
-git add .
-git commit -m "Task 02 — Stopwatch web application"
-git branch -M main
-git remote add origin https://github.com/<your-username>/SCT_WD_2.git
-git push -u origin main
+
